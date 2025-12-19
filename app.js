@@ -417,6 +417,26 @@
 
 
 // 29. Use a loop to find the second-largest number in an array [10, 99, 23, 87, 56].
+//Solution
+// let array = [10, 99, 23, 87, 56];
+// let largestNum = 0;
+// let secondLargest = 0;
+// for(let i = 0; i < array.length; i ++){
+//     if(array[i] > largestNum){
+//         seconLargest = largestNum;
+//         largestNum = array[i];
+
+//     } else if(array[i] > secondLargest && array[i] < largestNum){
+//         secondLargest = array[i];
+//     }
+// }
+
+// console.log(secondLargest);
+// console.log(largestNum);
+
+
+
+
 
 
 // 30. Given an array [1, 2, 3, 4, 5], reverse the array manually using a loop (don’t use
@@ -440,6 +460,9 @@
 
 // 32. Create a loop that finds the difference between the largest and smallest numbers in an
 // array [11, 4, 99, 2, 47].
+
+
+
 
 
 // 33. Given an array [0, -1, -5, 6, 8, -3], count how many negative numbers are in the array.
@@ -478,6 +501,20 @@
 // }
 
 // 36. Given an array [1, 2, 3, 4, 5, 6], use a loop to swap the first and last elements.
+//Solution
+// let array = [1, 2, 3, 4, 5, 6];
+// console.log(array);
+// let firstEl = array[0];
+// let lastEl = array[array.length-1];
+// console.log(firstEl);
+// console.log(lastEl);
+
+// for(let i = 0; i<1; i++){
+//     array.splice(0,1,lastEl);
+//     array.splice(5,1,firstEl);
+// }
+
+// console.log(array)
 
 
 // 37. Write a loop that checks whether all numbers in an array [2, 4, 6, 8] are even.
@@ -509,8 +546,17 @@
 
 
 // 39. Given an array [2, 2, 2, 2, 2], use a loop to check whether all elements are equal.
+//Solution
+// let array = [2, 2, 2, 2, 2];
+// let isEqual = true;
+// for(let i = 0; i<array.length; i++){
+//     if(array[i] !== array[0]){
+//         isEqual = false;
+        
+//     }
+// }
 
-
+// console.log(isEqual);
 
 
 
